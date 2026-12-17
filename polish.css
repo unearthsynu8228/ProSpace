@@ -1,0 +1,27 @@
+/* Final contrast, hierarchy, and motion pass */
+.landing-hero{background:radial-gradient(ellipse at 79% 45%,#f0edff 0,rgba(241,239,255,.56) 22%,transparent 49%),linear-gradient(180deg,#fff 0%,#fcfbff 100%)}
+.landing-hero-copy>p,.landing-section-intro>p,.feature-cards p,.phases-head>p,.landing-final p{color:#646e84}
+.landing-eyebrow{color:#626b83}
+.landing-proof{background:#f9f8ff;color:#626b83}
+.feature-cards article{box-shadow:0 3px 13px #2e34500a}
+.landing-phase-grid article{box-shadow:0 3px 13px #2e345008}
+.preview-window{box-shadow:0 22px 65px #29264c20;border-color:#dedcf0}
+.preview-project{background:linear-gradient(115deg,#242743 0%,#44416e 64%,#7063bd 100%)}
+.preview-greeting small,.preview-project small,.preview-stats small,.preview-row small{font-size:8px}
+.preview-greeting b{font-size:16px}.preview-greeting p{font-size:9px}
+.preview-project b{font-size:18px}.preview-project>div:first-child>span{font-size:8px}
+.preview-stats b{font-size:17px}.preview-label,.preview-label span{font-size:8px}
+.preview-row b{font-size:9px}.preview-row small,.preview-row strong{font-size:8px}
+.landing-social{color:#677188;font-size:10px}
+.landing-footer>span,.landing-footer a,.landing-footer>small{color:#687187}
+.section-overline,.eyebrow,.date-line{color:#747d93}
+.stat-label,.activity-row span,.project-meta,.progress-label,.phase-peek small{color:#68738a}
+.project-heading h3,.recent-info b,.activity-row b{color:#28314b}
+.phase-intro p{color:#737d94}
+.project-card:hover{box-shadow:0 13px 34px #29305318;border-color:#d8d3f5}
+.community-actions button{font-size:10px}
+.community-actions button.liked{box-shadow:0 0 0 3px #fff0f2}
+.hero-card{background:linear-gradient(112deg,#202541 0%,#33375c 57%,#6358a8 100%)}
+.phase-step.current{box-shadow:0 4px 14px color-mix(in srgb,var(--phase-accent,#7164dc) 13%,transparent)}
+.ai-fab{background:linear-gradient(115deg,#282b4b,#4b4385)}
+@media(max-width:600px){.preview-greeting b{font-size:14px}.preview-project b{font-size:16px}.landing-hero{background:radial-gradient(ellipse at 75% 70%,#f0edff,transparent 56%),#fff}}
